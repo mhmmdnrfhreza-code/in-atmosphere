@@ -3,26 +3,26 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-11-28T18:16:26.311Z",
-  "reportMode": "rush-hour",
+  "generatedAt": "2026-11-28T21:40:10.247Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.6,
-    "humidity": 93,
+    "temperature": 24.2,
+    "humidity": 96,
     "rain": 0,
-    "windSpeed": 0.4,
-    "windGust": 3.6
+    "windSpeed": 2,
+    "windGust": 5
   },
   "airQuality": {
-    "usAqi": 185,
+    "usAqi": 188,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 161.6,
-    "pm10": 162.1,
+    "pm25": 151.3,
+    "pm10": 151.3,
     "ozone": 1
   },
   "uv": {
@@ -33,11 +33,11 @@
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.2,
-    "maxTemperature": 30.3,
+    "minTemperature": 24.1,
+    "maxTemperature": 30.2,
     "maxPrecipitationProbability": 97,
-    "nextRainTime": "2026-11-29T03:00",
-    "nextRainProbability": 36,
+    "nextRainTime": "2026-11-29T00:00",
+    "nextRainProbability": 45,
     "peakRainTime": "2026-11-30T16:00"
   },
   "emergency": {
@@ -46,7 +46,7 @@
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 185, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "AQI Mencapai 188, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
       "Peluang Hujan Hari Ini Mencapai 97%."
     ]
   },
