@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-11-29T02:58:11.782Z",
+  "generatedAt": "2026-11-29T11:47:21.268Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,55 +11,57 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 28.4,
-    "humidity": 76,
-    "rain": 0,
-    "windSpeed": 2.5,
-    "windGust": 12.2
+    "temperature": 24.4,
+    "humidity": 97,
+    "rain": 0.2,
+    "windSpeed": 2.3,
+    "windGust": 9.7
   },
   "airQuality": {
-    "usAqi": 158,
-    "aqiLabel": "Tidak Sehat",
-    "aqiEmoji": "🔴",
-    "pm25": 65.9,
-    "pm10": 65.9,
-    "ozone": 60
+    "usAqi": 144,
+    "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
+    "aqiEmoji": "🟠",
+    "pm25": 69.6,
+    "pm10": 69.6,
+    "ozone": 49
   },
   "uv": {
-    "current": 4.8,
-    "maxToday": 7.7,
-    "label": "Sedang",
-    "emoji": "🟡",
-    "advice": "Paparan Radiasi UV Sedang. Berpotensi Menimbulkan Kerusakan Pada Sel Kulit Jika Terpapar Langsung Dalam Jangka Waktu Tertentu. Diperlukan Proteksi Dasar Saat Beraktivitas Di Luar Ruangan (Mengoleskan Tabir Surya (Sunscreen) Dengan SPF Dan Peringkat Minimal 15 - 30 PA++, Memakai Topi, Dan Menggunakan Pelindung Mata. Disarankan Juga Untuk Mencari Tempat Berteduh Saat Intensitas Matahari Mencapai Puncaknya Di Paruh Hari."
+    "current": 0,
+    "maxToday": 6.45,
+    "label": "Rendah",
+    "emoji": "🟢",
+    "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
     "minTemperature": 24,
-    "maxTemperature": 29.9,
-    "maxPrecipitationProbability": 82,
+    "maxTemperature": 30.2,
+    "maxPrecipitationProbability": 81,
     "nextRainTime": "2026-11-29T00:00",
-    "nextRainProbability": 64,
+    "nextRainProbability": 65,
     "peakRainTime": "2026-11-30T16:00"
   },
   "emergency": {
     "shouldSend": true,
-    "type": "AIR_QUALITY",
-    "severity": "WARNING",
+    "type": "HEAVY_RAIN",
+    "severity": "WATCH",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 158, Masuk Kategori Tidak Sehat Atau Lebih Buruk."
+      "BMKG mengeluarkan peringatan dini cuaca yang relevan dengan Bogor Tengah: Hujan Lebat disertai Petir di Jakarta."
     ]
   },
   "advice": {
-    "general": "Kualitas Udara Sedang Tidak Sehat. Kurangi Paparan Udara Luar Jika Memungkinkan. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
-    "outdoor": "Kurangi Aktivitas Luar Ruangan Berat Dan Pertimbangkan Memakai Masker.",
-    "sensitiveGroup": "Anak-Anak, Lansia, Dan Orang Dengan Gangguan Pernapasan Sebaiknya Berada Di Dalam Ruangan."
+    "general": "Kualitas Udara Mulai Kurang Baik Untuk Kelompok Sensitif. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
+    "outdoor": "Aktivitas Luar Ruangan Masih Bisa Dilakukan, Tetapi Jangan Terlalu Lama.",
+    "sensitiveGroup": "Kelompok Sensitif Sebaiknya Mengurangi Aktivitas Luar Ruangan Berat."
   },
   "bmkgWarning": {
-    "isActive": false,
-    "title": null,
-    "description": null,
-    "publishedAt": null,
-    "matchedKeywords": []
+    "isActive": true,
+    "title": "Hujan Lebat disertai Petir di Jakarta",
+    "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 17:20 WIB di sebagian wilayah Jakarta, khususnya di BABAKAN MADANG, BOGOR BARAT, BOGOR SELATAN, BOGOR TENGAH, BOGOR TIMUR, BOGOR UTARA, BOJONG GEDE, CARINGIN, CIAMPEA, CIAWI, CIBINONG, CIGOMBONG, CIGUDEG, CIJERUK, CILEUNGSI, CILODONG, CIOMAS, CITEUREUP, DRAMAGA, GUNUNG PUTRI, JAMBE, JASINGA, KLAPANUNGGAL, LEUWILIANG, MEGAMENDUNG, NANGGUNG, PAMIJAHAN, PARUNG PANJANG, RUMPIN, SUKARAJA, TAJURHALANG, TAMANSARI, TANJUNGSARI, TENJO, TENJOLAYA.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 19:50 WIB.",
+    "publishedAt": "Sun, 29 Nov 2026 17:10:00 +0700",
+    "matchedKeywords": [
+      "Bogor Tengah"
+    ]
   },
   "sources": [
     "Open-Meteo Weather API",
