@@ -3,8 +3,8 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-05T18:48:44.946Z",
-  "reportMode": "rush-hour",
+  "generatedAt": "2026-12-05T18:54:24.831Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
@@ -12,10 +12,10 @@
   },
   "weather": {
     "temperature": 25,
-    "humidity": 91,
+    "humidity": 93,
     "rain": 0,
     "windSpeed": 8.1,
-    "windGust": 8.6
+    "windGust": 14.8
   },
   "airQuality": {
     "usAqi": 170,
@@ -33,11 +33,11 @@
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.9,
+    "minTemperature": 24.5,
     "maxTemperature": 33,
     "maxPrecipitationProbability": 89,
-    "nextRainTime": "2026-12-06T14:00",
-    "nextRainProbability": 39,
+    "nextRainTime": "2026-12-06T15:00",
+    "nextRainProbability": 61,
     "peakRainTime": "2026-12-07T14:00"
   },
   "emergency": {
