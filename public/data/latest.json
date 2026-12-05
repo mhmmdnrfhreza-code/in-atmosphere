@@ -3,51 +3,51 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-05T10:31:15.921Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-05T18:48:44.946Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
-    "level": "danger"
+    "level": "warning"
   },
   "weather": {
-    "temperature": 28,
-    "humidity": 78,
-    "rain": 0.1,
-    "windSpeed": 2.7,
-    "windGust": 11.2
+    "temperature": 25,
+    "humidity": 91,
+    "rain": 0,
+    "windSpeed": 8.1,
+    "windGust": 8.6
   },
   "airQuality": {
-    "usAqi": 213,
-    "aqiLabel": "Sangat Tidak Sehat",
-    "aqiEmoji": "🟣",
-    "pm25": 79.2,
-    "pm10": 79.6,
-    "ozone": 229
+    "usAqi": 170,
+    "aqiLabel": "Tidak Sehat",
+    "aqiEmoji": "🔴",
+    "pm25": 128.5,
+    "pm10": 129,
+    "ozone": 0
   },
   "uv": {
-    "current": 0.1,
-    "maxToday": 8.7,
+    "current": 0,
+    "maxToday": 7.4,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 24,
-    "maxTemperature": 31.5,
-    "maxPrecipitationProbability": 98,
-    "nextRainTime": "2026-12-05T00:00",
-    "nextRainProbability": 86,
-    "peakRainTime": "2026-12-06T17:00"
+    "minTemperature": 23.9,
+    "maxTemperature": 33,
+    "maxPrecipitationProbability": 89,
+    "nextRainTime": "2026-12-06T14:00",
+    "nextRainProbability": 39,
+    "peakRainTime": "2026-12-07T14:00"
   },
   "emergency": {
     "shouldSend": true,
     "type": "AIR_QUALITY",
-    "severity": "DANGER",
+    "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 213, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 98%."
+      "AQI Mencapai 170, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "Peluang Hujan Hari Ini Mencapai 89%."
     ]
   },
   "advice": {
