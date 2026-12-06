@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-05T18:54:24.831Z",
+  "generatedAt": "2026-12-06T00:53:27.371Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,33 +11,33 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 25,
-    "humidity": 93,
+    "temperature": 27.9,
+    "humidity": 71,
     "rain": 0,
-    "windSpeed": 8.1,
-    "windGust": 14.8
+    "windSpeed": 5.1,
+    "windGust": 14.4
   },
   "airQuality": {
     "usAqi": 170,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 128.5,
-    "pm10": 129,
-    "ozone": 0
+    "pm25": 125.3,
+    "pm10": 125.7,
+    "ozone": 15
   },
   "uv": {
-    "current": 0,
-    "maxToday": 7.4,
+    "current": 0.9,
+    "maxToday": 8.25,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 24.5,
-    "maxTemperature": 33,
-    "maxPrecipitationProbability": 89,
-    "nextRainTime": "2026-12-06T15:00",
-    "nextRainProbability": 61,
+    "minTemperature": 24.9,
+    "maxTemperature": 32.5,
+    "maxPrecipitationProbability": 76,
+    "nextRainTime": "2026-12-06T00:00",
+    "nextRainProbability": 67,
     "peakRainTime": "2026-12-07T14:00"
   },
   "emergency": {
@@ -46,8 +46,7 @@
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 170, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 89%."
+      "AQI Mencapai 170, Masuk Kategori Tidak Sehat Atau Lebih Buruk."
     ]
   },
   "advice": {
