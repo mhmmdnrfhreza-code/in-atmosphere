@@ -3,42 +3,42 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-06T18:45:11.496Z",
-  "reportMode": "rush-hour",
+  "generatedAt": "2026-12-07T00:05:25.290Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 25.2,
+    "temperature": 25.1,
     "humidity": 91,
     "rain": 0,
-    "windSpeed": 2.4,
-    "windGust": 5.4
+    "windSpeed": 3.1,
+    "windGust": 10.1
   },
   "airQuality": {
     "usAqi": 174,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 168.1,
-    "pm10": 168.1,
-    "ozone": 1
+    "pm25": 130.4,
+    "pm10": 130.9,
+    "ozone": 27
   },
   "uv": {
-    "current": 0,
-    "maxToday": 9.05,
+    "current": 0.7,
+    "maxToday": 9.2,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 24.5,
+    "minTemperature": 24,
     "maxTemperature": 31.2,
-    "maxPrecipitationProbability": 100,
-    "nextRainTime": "2026-12-07T10:00",
-    "nextRainProbability": 22,
-    "peakRainTime": "2026-12-07T14:00"
+    "maxPrecipitationProbability": 98,
+    "nextRainTime": "2026-12-07T04:00",
+    "nextRainProbability": 16,
+    "peakRainTime": "2026-12-07T16:00"
   },
   "emergency": {
     "shouldSend": true,
@@ -47,7 +47,7 @@
     "title": "🚨 Emergency Alert",
     "reasons": [
       "AQI Mencapai 174, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 100%."
+      "Peluang Hujan Hari Ini Mencapai 98%."
     ]
   },
   "advice": {
