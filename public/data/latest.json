@@ -3,26 +3,26 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-08T19:43:45.921Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-08T21:57:48.147Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.7,
-    "humidity": 92,
+    "temperature": 23.9,
+    "humidity": 93,
     "rain": 0,
-    "windSpeed": 5.3,
-    "windGust": 11.5
+    "windSpeed": 4.6,
+    "windGust": 11.9
   },
   "airQuality": {
-    "usAqi": 172,
+    "usAqi": 178,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 155.1,
-    "pm10": 155.5,
+    "pm25": 134.6,
+    "pm10": 134.6,
     "ozone": 0
   },
   "uv": {
@@ -46,7 +46,7 @@
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 172, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "AQI Mencapai 178, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
       "Peluang Hujan Hari Ini Mencapai 96%."
     ]
   },
