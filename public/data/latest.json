@@ -3,52 +3,51 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-09T07:53:22.365Z",
-  "reportMode": "morning",
+  "generatedAt": "2026-12-09T18:49:00.776Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 28.2,
-    "humidity": 80,
-    "rain": 0.13,
-    "windSpeed": 4.6,
-    "windGust": 21.6
+    "temperature": 25,
+    "humidity": 89,
+    "rain": 0,
+    "windSpeed": 2.4,
+    "windGust": 18.7
   },
   "airQuality": {
-    "usAqi": 177,
+    "usAqi": 166,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 40.9,
-    "pm10": 41,
-    "ozone": 218
+    "pm25": 94.1,
+    "pm10": 94.1,
+    "ozone": 3
   },
   "uv": {
-    "current": 2.95,
-    "maxToday": 8.45,
+    "current": 0,
+    "maxToday": 7.95,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 24,
-    "maxTemperature": 32.1,
-    "maxPrecipitationProbability": 92,
-    "nextRainTime": "2026-12-09T12:00",
-    "nextRainProbability": 37,
-    "peakRainTime": "2026-12-10T16:00"
+    "minTemperature": 23.8,
+    "maxTemperature": 31.7,
+    "maxPrecipitationProbability": 98,
+    "nextRainTime": "2026-12-10T04:00",
+    "nextRainProbability": 51,
+    "peakRainTime": "2026-12-11T16:00"
   },
   "emergency": {
     "shouldSend": true,
-    "type": "MULTI_RISK",
+    "type": "AIR_QUALITY",
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 177, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 92%.",
-      "BMKG mengeluarkan peringatan dini cuaca yang relevan dengan Bogor Tengah: Hujan Lebat disertai Petir di Jakarta."
+      "AQI Mencapai 166, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "Peluang Hujan Hari Ini Mencapai 98%."
     ]
   },
   "advice": {
@@ -57,13 +56,11 @@
     "sensitiveGroup": "Anak-Anak, Lansia, Dan Orang Dengan Gangguan Pernapasan Sebaiknya Berada Di Dalam Ruangan."
   },
   "bmkgWarning": {
-    "isActive": true,
-    "title": "Hujan Lebat disertai Petir di Jakarta",
-    "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 12:45 WIB di sebagian wilayah Jakarta, khususnya di BOGOR TENGAH, BOGOR TIMUR, BOGOR UTARA, CARINGIN, CIBUNGBULANG, CIPAYUNG, CIRACAS, CISAUK, JAGAKARSA, KRAMATJATI, MAKASAR, PAMIJAHAN, PASAR REBO, RUMPIN, SERPONG, SETU.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 14:45 WIB.",
-    "publishedAt": "Wed, 09 Dec 2026 12:37:00 +0700",
-    "matchedKeywords": [
-      "Bogor Tengah"
-    ]
+    "isActive": false,
+    "title": null,
+    "description": null,
+    "publishedAt": null,
+    "matchedKeywords": []
   },
   "sources": [
     "Open-Meteo Weather API",
