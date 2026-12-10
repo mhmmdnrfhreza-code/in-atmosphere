@@ -3,30 +3,30 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-10T08:11:02.556Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-10T11:31:12.672Z",
+  "reportMode": "morning",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 26.3,
-    "humidity": 90,
-    "rain": 0.2,
-    "windSpeed": 4.2,
-    "windGust": 18.4
+    "temperature": 26,
+    "humidity": 95,
+    "rain": 0.03,
+    "windSpeed": 0.2,
+    "windGust": 4.7
   },
   "airQuality": {
-    "usAqi": 134,
+    "usAqi": 124,
     "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
     "aqiEmoji": "🟠",
-    "pm25": 31,
-    "pm10": 31.2,
-    "ozone": 155
+    "pm25": 61.5,
+    "pm10": 61.5,
+    "ozone": 43
   },
   "uv": {
-    "current": 1.35,
+    "current": 0,
     "maxToday": 9,
     "label": "Rendah",
     "emoji": "🟢",
@@ -38,7 +38,7 @@
     "maxPrecipitationProbability": 100,
     "nextRainTime": "2026-12-10T00:00",
     "nextRainProbability": 84,
-    "peakRainTime": "2026-12-10T16:00"
+    "peakRainTime": "2026-12-10T15:00"
   },
   "emergency": {
     "shouldSend": true,
