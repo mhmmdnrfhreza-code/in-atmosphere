@@ -3,42 +3,42 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-11T17:58:21.107Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-12T03:26:32.436Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.5,
-    "humidity": 96,
-    "rain": 0.07,
-    "windSpeed": 3,
-    "windGust": 7.6
+    "temperature": 29.4,
+    "humidity": 71,
+    "rain": 0.03,
+    "windSpeed": 4.2,
+    "windGust": 16.2
   },
   "airQuality": {
-    "usAqi": 170,
+    "usAqi": 169,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 47.7,
-    "pm10": 47.8,
-    "ozone": 74
+    "pm25": 53.9,
+    "pm10": 54.1,
+    "ozone": 206
   },
   "uv": {
-    "current": 0,
-    "maxToday": 8.8,
-    "label": "Rendah",
-    "emoji": "🟢",
-    "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
+    "current": 6.9,
+    "maxToday": 8.85,
+    "label": "Tinggi",
+    "emoji": "🟠",
+    "advice": "Tingkat Radiasi UV Tinggi. Berisiko Mempercepat Terjadinya Luka Bakar Matahari (Sunburn) Serta Kerusakan Kulit Jangka Panjang. Perlindungan Aktif Sangat Penting Diterapkan (Mengoleskan Tabir Surya (Sunscreen) Dengan Minimal SPF Dan Peringkat 30+ PA+++, Pakaian Pelindung, Dan Kacamata Anti-UV). Batasi Paparan Matahari Langsung Secara Signifikan, Terutama Antara Pukul 10.00 WIB - 16.00 WIB, Utamakan Melakukan Aktivitas Di Area Yang Teduh."
   },
   "forecast": {
     "minTemperature": 23.7,
-    "maxTemperature": 32.6,
-    "maxPrecipitationProbability": 100,
-    "nextRainTime": "2026-12-12T00:00",
-    "nextRainProbability": 26,
-    "peakRainTime": "2026-12-12T17:00"
+    "maxTemperature": 31.8,
+    "maxPrecipitationProbability": 91,
+    "nextRainTime": "2026-12-12T03:00",
+    "nextRainProbability": 60,
+    "peakRainTime": "2026-12-13T15:00"
   },
   "emergency": {
     "shouldSend": true,
@@ -46,8 +46,8 @@
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 170, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 100%."
+      "AQI Mencapai 169, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "Peluang Hujan Hari Ini Mencapai 91%."
     ]
   },
   "advice": {
