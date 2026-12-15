@@ -1,16 +1,16 @@
 {
-  "lastAqi": 139,
+  "lastAqi": 142,
   "lastUvIndex": 0,
   "lastRain": 0.03,
-  "lastWindGust": 9,
-  "lastCheckedAt": "2026-12-15T16:59:03.617Z",
+  "lastWindGust": 9.7,
+  "lastCheckedAt": "2026-12-15T17:00:52.650Z",
   "lastEmergencyAlert": {
     "type": null,
     "severity": "WATCH",
     "sentAt": "2026-12-15T16:59:03.617Z"
   },
-  "currentStatusMessageId": "1582441878790606890",
-  "currentStatusUpdatedAt": "2026-12-15T16:59:03.617Z",
+  "currentStatusMessageId": "1582442336376594543",
+  "currentStatusUpdatedAt": "2026-12-15T17:00:52.650Z",
   "activeEmergencyMessageId": "1582441877104492565",
   "previousEmergencyMessageId": "1582302091089543189",
   "activeEmergencyFingerprint": "type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 100%.|bmkg=false|aqi=UNHEALTHY_SENSITIVE|uv=LOW|weather=HIGH_RAIN_PROBABILITY",
