@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-17T19:15:08.790Z",
+  "generatedAt": "2026-12-17T23:00:27.536Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,33 +11,33 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.3,
-    "humidity": 97,
+    "temperature": 25,
+    "humidity": 91,
     "rain": 0,
-    "windSpeed": 1.9,
-    "windGust": 6.1
+    "windSpeed": 1.3,
+    "windGust": 4.7
   },
   "airQuality": {
-    "usAqi": 163,
+    "usAqi": 156,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 117.8,
-    "pm10": 119.7,
-    "ozone": 0
+    "pm25": 94.5,
+    "pm10": 95.5,
+    "ozone": 2
   },
   "uv": {
-    "current": 0,
+    "current": 0.1,
     "maxToday": 8.5,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 24.2,
-    "maxTemperature": 30.4,
+    "minTemperature": 24.7,
+    "maxTemperature": 30.1,
     "maxPrecipitationProbability": 98,
-    "nextRainTime": "2026-12-18T11:00",
-    "nextRainProbability": 50,
+    "nextRainTime": "2026-12-18T07:00",
+    "nextRainProbability": 24,
     "peakRainTime": "2026-12-19T17:00"
   },
   "emergency": {
@@ -46,7 +46,7 @@
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 163, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "AQI Mencapai 156, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
       "Peluang Hujan Hari Ini Mencapai 98%."
     ]
   },
