@@ -3,26 +3,26 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-18T14:56:19.283Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-18T16:19:39.646Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 25.6,
-    "humidity": 96,
+    "temperature": 25.3,
+    "humidity": 97,
     "rain": 0,
-    "windSpeed": 1,
-    "windGust": 2.5
+    "windSpeed": 2.6,
+    "windGust": 5
   },
   "airQuality": {
-    "usAqi": 154,
+    "usAqi": 155,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 99.2,
-    "pm10": 99.4,
+    "pm25": 111.1,
+    "pm10": 112,
     "ozone": 0
   },
   "uv": {
@@ -35,10 +35,10 @@
   "forecast": {
     "minTemperature": 24.3,
     "maxTemperature": 30.5,
-    "maxPrecipitationProbability": 98,
+    "maxPrecipitationProbability": 100,
     "nextRainTime": "2026-12-18T00:00",
     "nextRainProbability": 60,
-    "peakRainTime": "2026-12-19T14:00"
+    "peakRainTime": "2026-12-18T15:00"
   },
   "emergency": {
     "shouldSend": true,
@@ -46,8 +46,8 @@
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 154, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 98%."
+      "AQI Mencapai 155, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "Peluang Hujan Hari Ini Mencapai 100%."
     ]
   },
   "advice": {
