@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-18T19:39:59.976Z",
+  "generatedAt": "2026-12-18T23:33:58.368Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,23 +11,23 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.3,
-    "humidity": 92,
+    "temperature": 25.2,
+    "humidity": 88,
     "rain": 0,
     "windSpeed": 2.9,
-    "windGust": 7.9
+    "windGust": 8.3
   },
   "airQuality": {
-    "usAqi": 157,
+    "usAqi": 155,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 119.2,
-    "pm10": 121.1,
-    "ozone": 0
+    "pm25": 97.1,
+    "pm10": 97.8,
+    "ozone": 5
   },
   "uv": {
-    "current": 0,
-    "maxToday": 7.75,
+    "current": 0.1,
+    "maxToday": 9.25,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
@@ -35,9 +35,9 @@
   "forecast": {
     "minTemperature": 24,
     "maxTemperature": 30.9,
-    "maxPrecipitationProbability": 98,
+    "maxPrecipitationProbability": 97,
     "nextRainTime": "2026-12-19T13:00",
-    "nextRainProbability": 67,
+    "nextRainProbability": 65,
     "peakRainTime": "2026-12-20T16:00"
   },
   "emergency": {
@@ -46,8 +46,8 @@
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 157, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 98%."
+      "AQI Mencapai 155, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "Peluang Hujan Hari Ini Mencapai 97%."
     ]
   },
   "advice": {
