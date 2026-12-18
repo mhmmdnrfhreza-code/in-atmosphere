@@ -3,8 +3,8 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-18T02:06:01.422Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-18T02:41:11.934Z",
+  "reportMode": "morning",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
@@ -13,9 +13,9 @@
   "weather": {
     "temperature": 29.1,
     "humidity": 73,
-    "rain": 0,
-    "windSpeed": 2.2,
-    "windGust": 14.8
+    "rain": 0.03,
+    "windSpeed": 2.7,
+    "windGust": 14
   },
   "airQuality": {
     "usAqi": 157,

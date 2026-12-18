@@ -1,16 +1,16 @@
 {
   "lastAqi": 157,
   "lastUvIndex": 4.25,
-  "lastRain": 0,
-  "lastWindGust": 14.8,
-  "lastCheckedAt": "2026-12-18T02:06:01.422Z",
+  "lastRain": 0.03,
+  "lastWindGust": 14,
+  "lastCheckedAt": "2026-12-18T02:41:11.934Z",
   "lastEmergencyAlert": {
     "type": "AIR_QUALITY",
     "severity": "WARNING",
     "sentAt": "2026-12-18T02:06:01.422Z"
   },
-  "currentStatusMessageId": "1583304302930174084",
-  "currentStatusUpdatedAt": "2026-12-18T02:06:01.422Z",
+  "currentStatusMessageId": "1583313152957874431",
+  "currentStatusUpdatedAt": "2026-12-18T02:41:11.934Z",
   "activeEmergencyMessageId": "1583304300917039197",
   "previousEmergencyMessageId": "1583257603708817470",
   "activeEmergencyFingerprint": "type=AIR_QUALITY|severity=WARNING|reasons=aqi mencapai 157, masuk kategori tidak sehat atau lebih buruk.;peluang hujan hari ini mencapai 96%.|bmkg=false|aqi=UNHEALTHY|uv=MODERATE|weather=HIGH_RAIN_PROBABILITY",
