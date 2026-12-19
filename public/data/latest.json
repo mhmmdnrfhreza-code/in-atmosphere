@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-19T08:30:18.073Z",
+  "generatedAt": "2026-12-19T14:33:35.537Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,22 +11,22 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 28.2,
-    "humidity": 81,
-    "rain": 0.05,
-    "windSpeed": 4.2,
-    "windGust": 14.8
+    "temperature": 25.2,
+    "humidity": 96,
+    "rain": 0.08,
+    "windSpeed": 2.2,
+    "windGust": 7.6
   },
   "airQuality": {
-    "usAqi": 156,
+    "usAqi": 157,
     "aqiLabel": "Tidak Sehat",
     "aqiEmoji": "🔴",
-    "pm25": 34.1,
-    "pm10": 34.2,
-    "ozone": 37
+    "pm25": 102,
+    "pm10": 103.4,
+    "ozone": 0
   },
   "uv": {
-    "current": 0.1,
+    "current": 0,
     "maxToday": 8.95,
     "label": "Rendah",
     "emoji": "🟢",
@@ -35,20 +35,19 @@
   "forecast": {
     "minTemperature": 24.1,
     "maxTemperature": 31.3,
-    "maxPrecipitationProbability": 94,
+    "maxPrecipitationProbability": 96,
     "nextRainTime": "2026-12-19T11:00",
-    "nextRainProbability": 40,
-    "peakRainTime": "2026-12-19T15:00"
+    "nextRainProbability": 54,
+    "peakRainTime": "2026-12-19T16:00"
   },
   "emergency": {
     "shouldSend": true,
-    "type": "MULTI_RISK",
+    "type": "AIR_QUALITY",
     "severity": "WARNING",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "AQI Mencapai 156, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
-      "Peluang Hujan Hari Ini Mencapai 94%.",
-      "BMKG mengeluarkan peringatan dini cuaca yang relevan dengan Bogor Tengah: Hujan Lebat disertai Petir di Jakarta."
+      "AQI Mencapai 157, Masuk Kategori Tidak Sehat Atau Lebih Buruk.",
+      "Peluang Hujan Hari Ini Mencapai 96%."
     ]
   },
   "advice": {
@@ -57,13 +56,11 @@
     "sensitiveGroup": "Anak-Anak, Lansia, Dan Orang Dengan Gangguan Pernapasan Sebaiknya Berada Di Dalam Ruangan."
   },
   "bmkgWarning": {
-    "isActive": true,
-    "title": "Hujan Lebat disertai Petir di Jakarta",
-    "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 14:10 WIB di sebagian wilayah Jakarta, khususnya di BATUCEPER, BENDA, BOGOR BARAT, BOGOR SELATAN, BOGOR TENGAH, BOGOR TIMUR, BOGOR UTARA, CARINGIN, CIAMPEA, CIAWI, CIBUNGBULANG, CIJERUK, CIKARANG SELATAN, CIKARANG UTARA, CIOMAS, CIPONDOH, CIPUTAT, CISAUK, CURUG, DRAMAGA, GAMBIR, GROGOL PETAMBURAN, GUNUNG KALER, JASINGA, JATIUWUNG, KEBON JERUK, KELAPA DUA, KEMIRI, KRESEK, KRONJO, LEGOK, LEUWILIANG, MEGAMENDUNG, MEKAR BARU, NANGGUNG, PAGEDANGAN, PAL MERAH, PAMIJAHAN, PAMULANG, PANONGAN, PARUNG PANJANG, PASAR KEMIS, RAJEG, RUMPIN, SERPONG, SINDANG JAYA, TAMAN SARI, TAMANSARI, TAMBORA, TANAH ABANG, TANGERANG, TENJOLAYA.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 16:10 WIB.",
-    "publishedAt": "Sat, 19 Dec 2026 14:00:00 +0700",
-    "matchedKeywords": [
-      "Bogor Tengah"
-    ]
+    "isActive": false,
+    "title": null,
+    "description": null,
+    "publishedAt": null,
+    "matchedKeywords": []
   },
   "sources": [
     "Open-Meteo Weather API",
