@@ -1,16 +1,16 @@
 {
-  "lastAqi": 122,
+  "lastAqi": 134,
   "lastUvIndex": 0,
   "lastRain": 0,
-  "lastWindGust": 9.7,
-  "lastCheckedAt": "2026-12-21T19:50:42.344Z",
+  "lastWindGust": 6.1,
+  "lastCheckedAt": "2026-12-21T22:57:30.871Z",
   "lastEmergencyAlert": {
     "type": null,
     "severity": "WATCH",
     "sentAt": "2026-12-21T16:03:47.580Z"
   },
-  "currentStatusMessageId": "1584659407382257815",
-  "currentStatusUpdatedAt": "2026-12-21T19:50:42.344Z",
+  "currentStatusMessageId": "1584706412699844659",
+  "currentStatusUpdatedAt": "2026-12-21T22:57:30.871Z",
   "activeEmergencyMessageId": null,
   "previousEmergencyMessageId": "1584602296841412649",
   "activeEmergencyFingerprint": null,

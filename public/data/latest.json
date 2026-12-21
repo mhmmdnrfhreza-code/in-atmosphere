@@ -3,26 +3,26 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-21T19:50:42.344Z",
-  "reportMode": "rush-hour",
+  "generatedAt": "2026-12-21T22:57:30.871Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Waspada",
     "description": "Kualitas udara atau kondisi lingkungan mulai kurang baik. Kurangi paparan luar ruangan jika diperlukan.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 23.7,
-    "humidity": 94,
+    "temperature": 23.3,
+    "humidity": 89,
     "rain": 0,
-    "windSpeed": 4.5,
-    "windGust": 9.7
+    "windSpeed": 1.6,
+    "windGust": 6.1
   },
   "airQuality": {
-    "usAqi": 122,
+    "usAqi": 134,
     "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
     "aqiEmoji": "🟠",
     "pm25": 49.2,
-    "pm10": 50.3,
+    "pm10": 51,
     "ozone": 1
   },
   "uv": {
@@ -33,12 +33,12 @@
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.5,
-    "maxTemperature": 29.9,
-    "maxPrecipitationProbability": 69,
-    "nextRainTime": "2026-12-22T12:00",
-    "nextRainProbability": 46,
-    "peakRainTime": "2026-12-23T16:00"
+    "minTemperature": 23.1,
+    "maxTemperature": 30.4,
+    "maxPrecipitationProbability": 71,
+    "nextRainTime": "2026-12-22T00:00",
+    "nextRainProbability": 31,
+    "peakRainTime": "2026-12-23T15:00"
   },
   "emergency": {
     "shouldSend": false,
@@ -48,7 +48,7 @@
     "reasons": []
   },
   "advice": {
-    "general": "Kualitas Udara Mulai Kurang Baik Untuk Kelompok Sensitif.",
+    "general": "Kualitas Udara Mulai Kurang Baik Untuk Kelompok Sensitif. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
     "outdoor": "Aktivitas Luar Ruangan Masih Bisa Dilakukan, Tetapi Jangan Terlalu Lama.",
     "sensitiveGroup": "Kelompok Sensitif Sebaiknya Mengurangi Aktivitas Luar Ruangan Berat."
   },
