@@ -1,23 +1,23 @@
 {
-  "lastAqi": 117,
+  "lastAqi": 122,
   "lastUvIndex": 0,
   "lastRain": 0,
-  "lastWindGust": 10.8,
-  "lastCheckedAt": "2026-12-21T16:03:47.580Z",
+  "lastWindGust": 9.7,
+  "lastCheckedAt": "2026-12-21T19:50:42.344Z",
   "lastEmergencyAlert": {
     "type": null,
     "severity": "WATCH",
     "sentAt": "2026-12-21T16:03:47.580Z"
   },
-  "currentStatusMessageId": "1584602298812735569",
-  "currentStatusUpdatedAt": "2026-12-21T16:03:47.580Z",
-  "activeEmergencyMessageId": "1584602296841412649",
-  "previousEmergencyMessageId": "1584453021843324931",
-  "activeEmergencyFingerprint": "type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 100%.|bmkg=false|aqi=UNHEALTHY_SENSITIVE|uv=LOW|weather=HIGH_RAIN_PROBABILITY",
-  "previousEmergencyFingerprint": "type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 100%.|bmkg=false|aqi=UNHEALTHY_SENSITIVE|uv=MODERATE|weather=HIGH_RAIN_PROBABILITY",
-  "activeEmergencySentAt": "2026-12-21T16:03:47.580Z",
-  "previousEmergencySentAt": "2026-12-21T06:10:37.626Z",
-  "recoveryMessageId": null,
-  "recoverySentAt": null,
-  "recoveryFingerprint": null
+  "currentStatusMessageId": "1584659407382257815",
+  "currentStatusUpdatedAt": "2026-12-21T19:50:42.344Z",
+  "activeEmergencyMessageId": null,
+  "previousEmergencyMessageId": "1584602296841412649",
+  "activeEmergencyFingerprint": null,
+  "previousEmergencyFingerprint": "type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 100%.|bmkg=false|aqi=UNHEALTHY_SENSITIVE|uv=LOW|weather=HIGH_RAIN_PROBABILITY",
+  "activeEmergencySentAt": null,
+  "previousEmergencySentAt": "2026-12-21T16:03:47.580Z",
+  "recoveryMessageId": "1584659400436490292",
+  "recoverySentAt": "2026-12-21T19:50:42.344Z",
+  "recoveryFingerprint": "recovered:type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 100%.|bmkg=false|aqi=UNHEALTHY_SENSITIVE|uv=LOW|weather=HIGH_RAIN_PROBABILITY"
 }
