@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-20T20:40:55.277Z",
+  "generatedAt": "2026-12-21T00:20:41.346Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,23 +11,23 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.1,
-    "humidity": 98,
+    "temperature": 25.5,
+    "humidity": 92,
     "rain": 0,
-    "windSpeed": 2.4,
-    "windGust": 7.2
+    "windSpeed": 5.9,
+    "windGust": 14.4
   },
   "airQuality": {
-    "usAqi": 143,
+    "usAqi": 108,
     "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
     "aqiEmoji": "🟠",
-    "pm25": 31.7,
-    "pm10": 32,
-    "ozone": 0
+    "pm25": 22.8,
+    "pm10": 22.9,
+    "ozone": 6
   },
   "uv": {
-    "current": 0,
-    "maxToday": 7.35,
+    "current": 0.35,
+    "maxToday": 4.75,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
@@ -37,8 +37,8 @@
     "maxTemperature": 28.2,
     "maxPrecipitationProbability": 100,
     "nextRainTime": "2026-12-21T00:00",
-    "nextRainProbability": 86,
-    "peakRainTime": "2026-12-21T15:00"
+    "nextRainProbability": 96,
+    "peakRainTime": "2026-12-21T14:00"
   },
   "emergency": {
     "shouldSend": true,
