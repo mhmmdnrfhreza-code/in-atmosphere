@@ -3,8 +3,8 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-22T17:35:15.936Z",
-  "reportMode": "rush-hour",
+  "generatedAt": "2026-12-22T18:12:42.934Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
@@ -14,15 +14,15 @@
     "temperature": 24.8,
     "humidity": 86,
     "rain": 0,
-    "windSpeed": 7.7,
-    "windGust": 15.5
+    "windSpeed": 8.2,
+    "windGust": 15.8
   },
   "airQuality": {
-    "usAqi": 103,
-    "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
-    "aqiEmoji": "🟠",
-    "pm25": 41.3,
-    "pm10": 41.6,
+    "usAqi": 100,
+    "aqiLabel": "Sedang",
+    "aqiEmoji": "🟡",
+    "pm25": 40,
+    "pm10": 40.3,
     "ozone": 2
   },
   "uv": {
@@ -50,9 +50,9 @@
     ]
   },
   "advice": {
-    "general": "Kualitas Udara Mulai Kurang Baik Untuk Kelompok Sensitif. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
-    "outdoor": "Aktivitas Luar Ruangan Masih Bisa Dilakukan, Tetapi Jangan Terlalu Lama.",
-    "sensitiveGroup": "Kelompok Sensitif Sebaiknya Mengurangi Aktivitas Luar Ruangan Berat."
+    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
+    "outdoor": "Aktivitas Luar Ruangan Masih Dapat Dilakukan Dengan Memperhatikan Kondisi Sekitar.",
+    "sensitiveGroup": "Kelompok Sensitif Tetap Disarankan Memperhatikan Gejala Seperti Sesak, Batuk, Atau Iritasi."
   },
   "bmkgWarning": {
     "isActive": false,
