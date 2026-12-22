@@ -3,42 +3,42 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-22T11:21:46.475Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-22T17:35:15.936Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 26.3,
-    "humidity": 82,
+    "temperature": 24.8,
+    "humidity": 86,
     "rain": 0,
-    "windSpeed": 7.8,
-    "windGust": 16.6
+    "windSpeed": 7.7,
+    "windGust": 15.5
   },
   "airQuality": {
-    "usAqi": 124,
+    "usAqi": 103,
     "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
     "aqiEmoji": "🟠",
-    "pm25": 28.9,
-    "pm10": 29.6,
-    "ozone": 16
+    "pm25": 41.3,
+    "pm10": 41.6,
+    "ozone": 2
   },
   "uv": {
     "current": 0,
-    "maxToday": 7.1,
+    "maxToday": 8.3,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.6,
-    "maxTemperature": 30,
-    "maxPrecipitationProbability": 90,
-    "nextRainTime": "2026-12-22T00:00",
-    "nextRainProbability": 29,
-    "peakRainTime": "2026-12-23T15:00"
+    "minTemperature": 23.8,
+    "maxTemperature": 29.4,
+    "maxPrecipitationProbability": 93,
+    "nextRainTime": "2026-12-23T10:00",
+    "nextRainProbability": 45,
+    "peakRainTime": "2026-12-24T13:00"
   },
   "emergency": {
     "shouldSend": true,
@@ -46,7 +46,7 @@
     "severity": "WATCH",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "Peluang Hujan Hari Ini Mencapai 90%."
+      "Peluang Hujan Hari Ini Mencapai 93%."
     ]
   },
   "advice": {
