@@ -3,41 +3,41 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-23T10:50:33.958Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-23T17:24:48.803Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 26.1,
-    "humidity": 94,
-    "rain": 0.03,
-    "windSpeed": 2.4,
-    "windGust": 10.1
+    "temperature": 24.1,
+    "humidity": 91,
+    "rain": 0,
+    "windSpeed": 3.8,
+    "windGust": 7.2
   },
   "airQuality": {
-    "usAqi": 83,
+    "usAqi": 96,
     "aqiLabel": "Sedang",
     "aqiEmoji": "🟡",
-    "pm25": 31,
-    "pm10": 31.3,
-    "ozone": 9
+    "pm25": 73.6,
+    "pm10": 74,
+    "ozone": 0
   },
   "uv": {
-    "current": 0.15,
-    "maxToday": 9.25,
+    "current": 0,
+    "maxToday": 7.05,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.4,
-    "maxTemperature": 29.1,
-    "maxPrecipitationProbability": 99,
-    "nextRainTime": "2026-12-23T00:00",
-    "nextRainProbability": 51,
+    "minTemperature": 23.5,
+    "maxTemperature": 28.3,
+    "maxPrecipitationProbability": 100,
+    "nextRainTime": "2026-12-24T05:00",
+    "nextRainProbability": 36,
     "peakRainTime": "2026-12-24T14:00"
   },
   "emergency": {
@@ -46,7 +46,7 @@
     "severity": "WATCH",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "Peluang Hujan Hari Ini Mencapai 99%."
+      "Peluang Hujan Hari Ini Mencapai 100%."
     ]
   },
   "advice": {
