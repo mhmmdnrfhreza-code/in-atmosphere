@@ -3,14 +3,14 @@
   "lastUvIndex": 7.35,
   "lastRain": 0.1,
   "lastWindGust": 25.2,
-  "lastCheckedAt": "2026-12-23T03:35:42.130Z",
+  "lastCheckedAt": "2026-12-23T03:37:37.390Z",
   "lastEmergencyAlert": {
     "type": null,
     "severity": "WATCH",
     "sentAt": "2026-12-23T03:35:42.130Z"
   },
-  "currentStatusMessageId": "1585138810235134163",
-  "currentStatusUpdatedAt": "2026-12-23T03:35:42.130Z",
+  "currentStatusMessageId": "1585139291879772162",
+  "currentStatusUpdatedAt": "2026-12-23T03:37:37.390Z",
   "activeEmergencyMessageId": "1585138808456745062",
   "previousEmergencyMessageId": "1585076899003105292",
   "activeEmergencyFingerprint": "type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 99%.|bmkg=false|aqi=MODERATE|uv=HIGH|weather=HIGH_RAIN_PROBABILITY",
