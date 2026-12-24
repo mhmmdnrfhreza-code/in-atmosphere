@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-23T22:48:54.307Z",
+  "generatedAt": "2026-12-24T03:08:47.504Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,48 +11,49 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 24,
-    "humidity": 96,
-    "rain": 0,
-    "windSpeed": 2.7,
-    "windGust": 8.3
+    "temperature": 27.5,
+    "humidity": 84,
+    "rain": 0.03,
+    "windSpeed": 6.4,
+    "windGust": 26.6
   },
   "airQuality": {
-    "usAqi": 99,
-    "aqiLabel": "Sedang",
-    "aqiEmoji": "🟡",
-    "pm25": 35.5,
-    "pm10": 35.9,
-    "ozone": 0
+    "usAqi": 102,
+    "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
+    "aqiEmoji": "🟠",
+    "pm25": 21.8,
+    "pm10": 24,
+    "ozone": 50
   },
   "uv": {
-    "current": 0,
-    "maxToday": 5.35,
-    "label": "Rendah",
-    "emoji": "🟢",
-    "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
+    "current": 8.5,
+    "maxToday": 7.9,
+    "label": "Sangat Tinggi",
+    "emoji": "🔴",
+    "advice": "Radiasi UV Kritis. Dapat Merusak Jaringan Kulit Dan Mata Dalam Waktu Singkat Tanpa Perlindungan Ekstra. Meminimalkan Aktivitas Luar Ruangan Selama Jam-Jam Puncak Radiasi. Jika Harus Keluar Rumah, Wajib Menggunakan Perlindungan Maksimal (Pakaian Tertutup, Topi Bertepi Lebar, Kacamata Hitam Yang Memblokir Sinar UV, Serta Mengoleskan Kembali Tabir Surya (Sunscreen) Dengan SPF Dan Peringkat 30+ - 50+ PA++++ Secara Berkala Setiap Dua Jam)."
   },
   "forecast": {
-    "minTemperature": 23.8,
-    "maxTemperature": 27.3,
+    "minTemperature": 23.7,
+    "maxTemperature": 27.6,
     "maxPrecipitationProbability": 100,
     "nextRainTime": "2026-12-24T00:00",
-    "nextRainProbability": 13,
-    "peakRainTime": "2026-12-24T14:00"
+    "nextRainProbability": 88,
+    "peakRainTime": "2026-12-24T13:00"
   },
   "emergency": {
     "shouldSend": true,
-    "type": null,
+    "type": "AIR_QUALITY",
     "severity": "WATCH",
     "title": "🚨 Emergency Alert",
     "reasons": [
+      "AQI Berubah Dari Level Aman/Sedang Menjadi Tidak Sehat Untuk Kelompok Sensitif.",
       "Peluang Hujan Hari Ini Mencapai 100%."
     ]
   },
   "advice": {
-    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
-    "outdoor": "Aktivitas Luar Ruangan Masih Dapat Dilakukan Dengan Memperhatikan Kondisi Sekitar.",
-    "sensitiveGroup": "Kelompok Sensitif Tetap Disarankan Memperhatikan Gejala Seperti Sesak, Batuk, Atau Iritasi."
+    "general": "Kualitas Udara Mulai Kurang Baik Untuk Kelompok Sensitif. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
+    "outdoor": "Aktivitas Luar Ruangan Masih Bisa Dilakukan, Tetapi Jangan Terlalu Lama. UV Sedang Tinggi, Gunakan Sunscreen, Topi, dan Hindari Paparan Matahari Langsung Terlalu Lama.",
+    "sensitiveGroup": "Kelompok Sensitif Sebaiknya Mengurangi Aktivitas Luar Ruangan Berat."
   },
   "bmkgWarning": {
     "isActive": false,
