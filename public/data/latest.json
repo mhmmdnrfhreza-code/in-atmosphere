@@ -3,38 +3,38 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-24T03:40:47.221Z",
-  "reportMode": "morning",
+  "generatedAt": "2026-12-24T10:52:12.856Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 27.7,
-    "humidity": 82,
-    "rain": 0.1,
-    "windSpeed": 6.2,
-    "windGust": 27.4
+    "temperature": 26.3,
+    "humidity": 93,
+    "rain": 0.03,
+    "windSpeed": 3.2,
+    "windGust": 8.6
   },
   "airQuality": {
-    "usAqi": 102,
-    "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
-    "aqiEmoji": "🟠",
-    "pm25": 21.8,
-    "pm10": 24,
-    "ozone": 50
+    "usAqi": 100,
+    "aqiLabel": "Sedang",
+    "aqiEmoji": "🟡",
+    "pm25": 33.6,
+    "pm10": 34.2,
+    "ozone": 17
   },
   "uv": {
-    "current": 8.5,
-    "maxToday": 7.9,
-    "label": "Sangat Tinggi",
-    "emoji": "🔴",
-    "advice": "Radiasi UV Kritis. Dapat Merusak Jaringan Kulit Dan Mata Dalam Waktu Singkat Tanpa Perlindungan Ekstra. Meminimalkan Aktivitas Luar Ruangan Selama Jam-Jam Puncak Radiasi. Jika Harus Keluar Rumah, Wajib Menggunakan Perlindungan Maksimal (Pakaian Tertutup, Topi Bertepi Lebar, Kacamata Hitam Yang Memblokir Sinar UV, Serta Mengoleskan Kembali Tabir Surya (Sunscreen) Dengan SPF Dan Peringkat 30+ - 50+ PA++++ Secara Berkala Setiap Dua Jam)."
+    "current": 0.1,
+    "maxToday": 5.05,
+    "label": "Rendah",
+    "emoji": "🟢",
+    "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
     "minTemperature": 23.7,
-    "maxTemperature": 27.6,
+    "maxTemperature": 28.8,
     "maxPrecipitationProbability": 100,
     "nextRainTime": "2026-12-24T00:00",
     "nextRainProbability": 88,
@@ -50,9 +50,9 @@
     ]
   },
   "advice": {
-    "general": "Kualitas Udara Mulai Kurang Baik Untuk Kelompok Sensitif. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
-    "outdoor": "Aktivitas Luar Ruangan Masih Bisa Dilakukan, Tetapi Jangan Terlalu Lama. UV Sedang Tinggi, Gunakan Sunscreen, Topi, dan Hindari Paparan Matahari Langsung Terlalu Lama.",
-    "sensitiveGroup": "Kelompok Sensitif Sebaiknya Mengurangi Aktivitas Luar Ruangan Berat."
+    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
+    "outdoor": "Aktivitas Luar Ruangan Masih Dapat Dilakukan Dengan Memperhatikan Kondisi Sekitar.",
+    "sensitiveGroup": "Kelompok Sensitif Tetap Disarankan Memperhatikan Gejala Seperti Sesak, Batuk, Atau Iritasi."
   },
   "bmkgWarning": {
     "isActive": false,
