@@ -3,38 +3,38 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-25T03:20:48.980Z",
-  "reportMode": "morning",
+  "generatedAt": "2026-12-25T10:14:39.861Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 25.8,
-    "humidity": 90,
-    "rain": 0.1,
-    "windSpeed": 10.8,
-    "windGust": 32.8
+    "temperature": 25.2,
+    "humidity": 94,
+    "rain": 0.25,
+    "windSpeed": 4.4,
+    "windGust": 20.5
   },
   "airQuality": {
-    "usAqi": 116,
+    "usAqi": 114,
     "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
     "aqiEmoji": "🟠",
-    "pm25": 17.9,
-    "pm10": 19.1,
-    "ozone": 38
+    "pm25": 29,
+    "pm10": 29.5,
+    "ozone": 12
   },
   "uv": {
-    "current": 6.95,
-    "maxToday": 8.75,
-    "label": "Tinggi",
-    "emoji": "🟠",
-    "advice": "Tingkat Radiasi UV Tinggi. Berisiko Mempercepat Terjadinya Luka Bakar Matahari (Sunburn) Serta Kerusakan Kulit Jangka Panjang. Perlindungan Aktif Sangat Penting Diterapkan (Mengoleskan Tabir Surya (Sunscreen) Dengan Minimal SPF Dan Peringkat 30+ PA+++, Pakaian Pelindung, Dan Kacamata Anti-UV). Batasi Paparan Matahari Langsung Secara Signifikan, Terutama Antara Pukul 10.00 WIB - 16.00 WIB, Utamakan Melakukan Aktivitas Di Area Yang Teduh."
+    "current": 0.2,
+    "maxToday": 7.7,
+    "label": "Rendah",
+    "emoji": "🟢",
+    "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
     "minTemperature": 23.6,
-    "maxTemperature": 29,
+    "maxTemperature": 30.2,
     "maxPrecipitationProbability": 100,
     "nextRainTime": "2026-12-25T02:00",
     "nextRainProbability": 37,
