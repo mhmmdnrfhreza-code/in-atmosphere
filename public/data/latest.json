@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-25T17:21:47.866Z",
+  "generatedAt": "2026-12-25T22:08:32.608Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,30 +11,30 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.3,
-    "humidity": 90,
+    "temperature": 24,
+    "humidity": 94,
     "rain": 0.03,
-    "windSpeed": 3.1,
-    "windGust": 6.8
+    "windSpeed": 6.7,
+    "windGust": 11.5
   },
   "airQuality": {
-    "usAqi": 101,
-    "aqiLabel": "Tidak Sehat Untuk Kelompok Sensitif",
-    "aqiEmoji": "🟠",
-    "pm25": 39.9,
-    "pm10": 40.2,
+    "usAqi": 82,
+    "aqiLabel": "Sedang",
+    "aqiEmoji": "🟡",
+    "pm25": 19.8,
+    "pm10": 20,
     "ozone": 3
   },
   "uv": {
     "current": 0,
-    "maxToday": 3.7,
+    "maxToday": 7.15,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.6,
-    "maxTemperature": 28,
+    "minTemperature": 23.8,
+    "maxTemperature": 29.7,
     "maxPrecipitationProbability": 100,
     "nextRainTime": "2026-12-26T00:00",
     "nextRainProbability": 67,
@@ -50,9 +50,9 @@
     ]
   },
   "advice": {
-    "general": "Kualitas Udara Mulai Kurang Baik Untuk Kelompok Sensitif. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
-    "outdoor": "Aktivitas Luar Ruangan Masih Bisa Dilakukan, Tetapi Jangan Terlalu Lama.",
-    "sensitiveGroup": "Kelompok Sensitif Sebaiknya Mengurangi Aktivitas Luar Ruangan Berat."
+    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
+    "outdoor": "Aktivitas Luar Ruangan Masih Dapat Dilakukan Dengan Memperhatikan Kondisi Sekitar.",
+    "sensitiveGroup": "Kelompok Sensitif Tetap Disarankan Memperhatikan Gejala Seperti Sesak, Batuk, Atau Iritasi."
   },
   "bmkgWarning": {
     "isActive": false,
