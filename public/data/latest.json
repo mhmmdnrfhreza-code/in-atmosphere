@@ -3,38 +3,38 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-26T03:19:30.069Z",
-  "reportMode": "morning",
+  "generatedAt": "2026-12-26T09:00:05.643Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
     "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
     "level": "warning"
   },
   "weather": {
-    "temperature": 24.5,
-    "humidity": 97,
-    "rain": 0.17,
-    "windSpeed": 5.4,
-    "windGust": 20.9
+    "temperature": 27.5,
+    "humidity": 79,
+    "rain": 0.05,
+    "windSpeed": 8.6,
+    "windGust": 19.8
   },
   "airQuality": {
     "usAqi": 80,
     "aqiLabel": "Sedang",
     "aqiEmoji": "🟡",
-    "pm25": 22.4,
-    "pm10": 22.9,
+    "pm25": 19.4,
+    "pm10": 19.9,
     "ozone": 22
   },
   "uv": {
-    "current": 6.25,
-    "maxToday": 1.3,
-    "label": "Tinggi",
-    "emoji": "🟠",
-    "advice": "Tingkat Radiasi UV Tinggi. Berisiko Mempercepat Terjadinya Luka Bakar Matahari (Sunburn) Serta Kerusakan Kulit Jangka Panjang. Perlindungan Aktif Sangat Penting Diterapkan (Mengoleskan Tabir Surya (Sunscreen) Dengan Minimal SPF Dan Peringkat 30+ PA+++, Pakaian Pelindung, Dan Kacamata Anti-UV). Batasi Paparan Matahari Langsung Secara Signifikan, Terutama Antara Pukul 10.00 WIB - 16.00 WIB, Utamakan Melakukan Aktivitas Di Area Yang Teduh."
+    "current": 0.65,
+    "maxToday": 4.55,
+    "label": "Rendah",
+    "emoji": "🟢",
+    "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.8,
-    "maxTemperature": 27.8,
+    "minTemperature": 24,
+    "maxTemperature": 28.1,
     "maxPrecipitationProbability": 97,
     "nextRainTime": "2026-12-26T00:00",
     "nextRainProbability": 93,
