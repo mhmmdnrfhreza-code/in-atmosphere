@@ -3,30 +3,30 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-27T10:02:33.628Z",
+  "generatedAt": "2026-12-27T16:54:04.063Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
-    "label": "Perlu Perhatian",
-    "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
-    "level": "warning"
+    "label": "Sedang",
+    "description": "Kondisi masih dapat diterima, tetapi kelompok sensitif tetap perlu memperhatikan kondisi tubuh.",
+    "level": "moderate"
   },
   "weather": {
-    "temperature": 26.2,
-    "humidity": 91,
-    "rain": 0.18,
-    "windSpeed": 5.8,
-    "windGust": 13
+    "temperature": 24.9,
+    "humidity": 92,
+    "rain": 0,
+    "windSpeed": 3.4,
+    "windGust": 6.8
   },
   "airQuality": {
-    "usAqi": 85,
+    "usAqi": 83,
     "aqiLabel": "Sedang",
     "aqiEmoji": "🟡",
-    "pm25": 19.7,
-    "pm10": 21.2,
-    "ozone": 31
+    "pm25": 39.3,
+    "pm10": 39.8,
+    "ozone": 4
   },
   "uv": {
-    "current": 0.3,
+    "current": 0,
     "maxToday": 8.4,
     "label": "Rendah",
     "emoji": "🟢",
@@ -34,23 +34,21 @@
   },
   "forecast": {
     "minTemperature": 23.4,
-    "maxTemperature": 28.7,
-    "maxPrecipitationProbability": 100,
+    "maxTemperature": 28.9,
+    "maxPrecipitationProbability": 67,
     "nextRainTime": "2026-12-27T05:00",
-    "nextRainProbability": 10,
-    "peakRainTime": "2026-12-27T14:00"
+    "nextRainProbability": 8,
+    "peakRainTime": "2026-12-28T14:00"
   },
   "emergency": {
-    "shouldSend": true,
+    "shouldSend": false,
     "type": null,
-    "severity": "WATCH",
-    "title": "🚨 Emergency Alert",
-    "reasons": [
-      "Peluang Hujan Hari Ini Mencapai 100%."
-    ]
+    "severity": null,
+    "title": "Tidak Ada Emergency Alert",
+    "reasons": []
   },
   "advice": {
-    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
+    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal.",
     "outdoor": "Aktivitas Luar Ruangan Masih Dapat Dilakukan Dengan Memperhatikan Kondisi Sekitar.",
     "sensitiveGroup": "Kelompok Sensitif Tetap Disarankan Memperhatikan Gejala Seperti Sesak, Batuk, Atau Iritasi."
   },
