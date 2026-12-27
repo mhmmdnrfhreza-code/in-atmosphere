@@ -3,52 +3,54 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-27T16:59:09.441Z",
-  "reportMode": "rush-hour",
+  "generatedAt": "2026-12-27T21:22:00.941Z",
+  "reportMode": "emergency-watch",
   "overallStatus": {
-    "label": "Sedang",
-    "description": "Kondisi masih dapat diterima, tetapi kelompok sensitif tetap perlu memperhatikan kondisi tubuh.",
-    "level": "moderate"
+    "label": "Perlu Perhatian",
+    "description": "Sistem mendeteksi kondisi yang perlu diperhatikan. Lihat bagian emergency dan saran praktis.",
+    "level": "warning"
   },
   "weather": {
-    "temperature": 24.9,
-    "humidity": 92,
+    "temperature": 23.6,
+    "humidity": 90,
     "rain": 0,
-    "windSpeed": 3.4,
-    "windGust": 6.8
+    "windSpeed": 5.4,
+    "windGust": 10.8
   },
   "airQuality": {
     "usAqi": 83,
     "aqiLabel": "Sedang",
     "aqiEmoji": "🟡",
-    "pm25": 39.3,
-    "pm10": 39.8,
-    "ozone": 4
+    "pm25": 18.5,
+    "pm10": 18.6,
+    "ozone": 3
   },
   "uv": {
     "current": 0,
-    "maxToday": 8.4,
+    "maxToday": 8.95,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 23.4,
-    "maxTemperature": 28.9,
-    "maxPrecipitationProbability": 67,
-    "nextRainTime": "2026-12-27T05:00",
-    "nextRainProbability": 8,
+    "minTemperature": 23.6,
+    "maxTemperature": 30.1,
+    "maxPrecipitationProbability": 97,
+    "nextRainTime": "2026-12-28T10:00",
+    "nextRainProbability": 29,
     "peakRainTime": "2026-12-28T14:00"
   },
   "emergency": {
-    "shouldSend": false,
+    "shouldSend": true,
     "type": null,
-    "severity": null,
-    "title": "Tidak Ada Emergency Alert",
-    "reasons": []
+    "severity": "WATCH",
+    "title": "🚨 Emergency Alert",
+    "reasons": [
+      "Peluang Hujan Hari Ini Mencapai 97%."
+    ]
   },
   "advice": {
-    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal.",
+    "general": "Kondisi Umum Masih Dapat Dipantau Secara Normal. Ada Peluang Hujan Cukup Tinggi, Siapkan Payung/Jas Hujan.",
     "outdoor": "Aktivitas Luar Ruangan Masih Dapat Dilakukan Dengan Memperhatikan Kondisi Sekitar.",
     "sensitiveGroup": "Kelompok Sensitif Tetap Disarankan Memperhatikan Gejala Seperti Sesak, Batuk, Atau Iritasi."
   },
