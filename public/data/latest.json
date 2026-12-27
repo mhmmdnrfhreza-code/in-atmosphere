@@ -3,8 +3,8 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-27T16:54:04.063Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-27T16:59:09.441Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Sedang",
     "description": "Kondisi masih dapat diterima, tetapi kelompok sensitif tetap perlu memperhatikan kondisi tubuh.",
