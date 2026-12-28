@@ -3,7 +3,7 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-28T08:48:57.421Z",
+  "generatedAt": "2026-12-28T19:57:10.147Z",
   "reportMode": "emergency-watch",
   "overallStatus": {
     "label": "Perlu Perhatian",
@@ -11,34 +11,34 @@
     "level": "warning"
   },
   "weather": {
-    "temperature": 28.5,
-    "humidity": 74,
-    "rain": 0.12,
-    "windSpeed": 7.4,
-    "windGust": 17.6
+    "temperature": 24.4,
+    "humidity": 91,
+    "rain": 0,
+    "windSpeed": 3,
+    "windGust": 7.6
   },
   "airQuality": {
-    "usAqi": 85,
+    "usAqi": 90,
     "aqiLabel": "Sedang",
     "aqiEmoji": "🟡",
-    "pm25": 15,
-    "pm10": 15.8,
-    "ozone": 30
+    "pm25": 52.5,
+    "pm10": 53.1,
+    "ozone": 0
   },
   "uv": {
-    "current": 2.7,
-    "maxToday": 9.15,
+    "current": 0,
+    "maxToday": 8.5,
     "label": "Rendah",
     "emoji": "🟢",
     "advice": "Indeks Radiasi UV Berada Pada Tingkat Minimum. Risiko Kerusakan Kulit Sangat Rendah Bagi Mayoritas Orang. Aman Untuk Beraktivitas Normal Di Luar Ruangan Tanpa Perlindungan Khusus. Namun, Bagi Individu Dengan Kulit Yang Sangat Sensitif Atau Jika Harus Berada Di Bawah Terik Matahari Dalam Durasi Yang Sangat Lama, Penggunaan Kacamata Hitam, Penggunaan Tabir Surya (Sunscreen) Dengan Proteksi Minimal Terhadap UV-A dan UV-B (SPF 15+) Tetap Disarankan."
   },
   "forecast": {
-    "minTemperature": 22.9,
-    "maxTemperature": 30,
-    "maxPrecipitationProbability": 96,
-    "nextRainTime": "2026-12-28T00:00",
-    "nextRainProbability": 74,
-    "peakRainTime": "2026-12-28T15:00"
+    "minTemperature": 23.8,
+    "maxTemperature": 30.6,
+    "maxPrecipitationProbability": 98,
+    "nextRainTime": "2026-12-29T10:00",
+    "nextRainProbability": 39,
+    "peakRainTime": "2026-12-29T16:00"
   },
   "emergency": {
     "shouldSend": true,
@@ -46,7 +46,7 @@
     "severity": "WATCH",
     "title": "🚨 Emergency Alert",
     "reasons": [
-      "Peluang Hujan Hari Ini Mencapai 96%."
+      "Peluang Hujan Hari Ini Mencapai 98%."
     ]
   },
   "advice": {
