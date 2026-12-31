@@ -3,8 +3,8 @@
   "city": "Bogor Tengah",
   "latitude": -6.5963564,
   "longitude": 106.7973188,
-  "generatedAt": "2026-12-31T17:48:47.932Z",
-  "reportMode": "emergency-watch",
+  "generatedAt": "2026-12-31T17:56:27.323Z",
+  "reportMode": "rush-hour",
   "overallStatus": {
     "label": "Waspada",
     "description": "Kualitas udara atau kondisi lingkungan mulai kurang baik. Kurangi paparan luar ruangan jika diperlukan.",
