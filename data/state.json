@@ -1,23 +1,23 @@
 {
-  "lastAqi": 128,
+  "lastAqi": 164,
   "lastUvIndex": 0,
   "lastRain": 0,
-  "lastWindGust": 9.4,
-  "lastCheckedAt": "2027-01-01T12:35:29.260Z",
+  "lastWindGust": 5.4,
+  "lastCheckedAt": "2027-01-01T18:17:22.659Z",
   "lastEmergencyAlert": {
-    "type": null,
-    "severity": "WATCH",
-    "sentAt": "2026-12-31T23:25:45.394Z"
+    "type": "AIR_QUALITY",
+    "severity": "WARNING",
+    "sentAt": "2027-01-01T18:17:22.659Z"
   },
-  "currentStatusMessageId": "1588536140519047239",
-  "currentStatusUpdatedAt": "2027-01-01T12:35:29.260Z",
-  "activeEmergencyMessageId": null,
+  "currentStatusMessageId": "1588622182961905867",
+  "currentStatusUpdatedAt": "2027-01-01T18:17:22.659Z",
+  "activeEmergencyMessageId": "1588622180554645747",
   "previousEmergencyMessageId": "1588337399870660772",
-  "activeEmergencyFingerprint": null,
+  "activeEmergencyFingerprint": "type=AIR_QUALITY|severity=WARNING|reasons=aqi mencapai 164, masuk kategori tidak sehat atau lebih buruk.;peluang hujan hari ini mencapai 98%.|bmkg=false|aqi=UNHEALTHY|uv=LOW|weather=HIGH_RAIN_PROBABILITY",
   "previousEmergencyFingerprint": "type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 88%.|bmkg=false|aqi=UNHEALTHY_SENSITIVE|uv=LOW|weather=HIGH_RAIN_PROBABILITY",
-  "activeEmergencySentAt": null,
+  "activeEmergencySentAt": "2027-01-01T18:17:22.659Z",
   "previousEmergencySentAt": "2026-12-31T23:25:45.394Z",
-  "recoveryMessageId": "1588405981212053701",
-  "recoverySentAt": "2027-01-01T03:58:17.054Z",
-  "recoveryFingerprint": "recovered:type=NONE|severity=WATCH|reasons=peluang hujan hari ini mencapai 88%.|bmkg=false|aqi=UNHEALTHY_SENSITIVE|uv=LOW|weather=HIGH_RAIN_PROBABILITY"
+  "recoveryMessageId": null,
+  "recoverySentAt": null,
+  "recoveryFingerprint": null
 }
