@@ -3,14 +3,14 @@
   "lastUvIndex": 8.25,
   "lastRain": 0,
   "lastWindGust": 16.2,
-  "lastCheckedAt": "2027-01-01T03:58:17.054Z",
+  "lastCheckedAt": "2027-01-01T03:59:30.122Z",
   "lastEmergencyAlert": {
     "type": null,
     "severity": "WATCH",
     "sentAt": "2026-12-31T23:25:45.394Z"
   },
-  "currentStatusMessageId": "1588405984471023741",
-  "currentStatusUpdatedAt": "2027-01-01T03:58:17.054Z",
+  "currentStatusMessageId": "1588406288436433069",
+  "currentStatusUpdatedAt": "2027-01-01T03:59:30.122Z",
   "activeEmergencyMessageId": null,
   "previousEmergencyMessageId": "1588337399870660772",
   "activeEmergencyFingerprint": null,
